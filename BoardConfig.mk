@@ -9,6 +9,8 @@ DEVICE_PATH := device/huawei/mediapadm5lte
 # Inherit from hi3660
 include device/huawei/hi3660/BoardConfigCommon.mk
 
+BOARD_SEPOLICY_M4DEFS += huawei_mediapadm5lte=true
+
 BOARD_VENDOR_SEPOLICY_DIRS += device/huawei/mediapadm5lte/sepolicy/vendor
 
 # Dynamic partitions (China EMUI 9.1 layout)
