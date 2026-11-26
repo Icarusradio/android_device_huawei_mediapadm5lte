@@ -44,3 +44,5 @@ BOARD_ROOT_EXTRA_FOLDERS += \
     
 # Vintf
 DEVICE_MANIFEST_FILE += $(DEVICE_PATH)/prebuilts/manifest.xml
+ODM_MANIFEST_SKUS += CMR-AL09
+ODM_MANIFEST_CMR-AL09_FILES += $(DEVICE_PATH)/prebuilts/manifest_cmr-al09.xml
