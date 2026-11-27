@@ -1,3 +1,6 @@
 genfscon sysfs /devices/platform/fff34000.pmic/fff34000.pmic:pmic_led@a0/leds/red/brightness u:object_r:sysfs_led:s0
 genfscon sysfs /devices/platform/fff34000.pmic/fff34000.pmic:pmic_led@a0/leds/green/brightness u:object_r:sysfs_led:s0
 genfscon sysfs /devices/platform/fff34000.pmic/fff34000.pmic:pmic_led@a0/leds/blue/brightness u:object_r:sysfs_led:s0
+genfscon sysfs /devices/platform/fff34000.pmic/fff34000.pmic:pmic_led@a0/leds/red/max_brightness u:object_r:sysfs_led:s0
+genfscon sysfs /devices/platform/fff34000.pmic/fff34000.pmic:pmic_led@a0/leds/green/max_brightness u:object_r:sysfs_led:s0
+genfscon sysfs /devices/platform/fff34000.pmic/fff34000.pmic:pmic_led@a0/leds/blue/max_brightness u:object_r:sysfs_led:s0
