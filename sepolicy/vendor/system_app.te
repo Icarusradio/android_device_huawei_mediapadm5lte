@@ -1,0 +1,2 @@
+# com.android.supl runs in system_app and registers the Huawei SUPL HAL callback.
+hal_client_domain(system_app, hal_hisupl)
