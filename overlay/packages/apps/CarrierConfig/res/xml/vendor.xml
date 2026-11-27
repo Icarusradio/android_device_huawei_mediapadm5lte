@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<!-- Restore the SUPL host used by the stock Chinese carrier profiles. -->
+<carrier_config_list>
+    <!-- Known mainland carrier IDs: China Mobile, China Unicom, China Telecom. -->
+    <carrier_config mcc="460" cid="1435">
+        <string name="gps.supl_host">supl.bd-caict.com</string>
+        <string name="gps.supl_port">7275</string>
+    </carrier_config>
+    <carrier_config mcc="460" cid="1436">
+        <string name="gps.supl_host">supl.bd-caict.com</string>
+        <string name="gps.supl_port">7275</string>
+    </carrier_config>
+    <carrier_config mcc="460" cid="2237">
+        <string name="gps.supl_host">supl.bd-caict.com</string>
+        <string name="gps.supl_port">7275</string>
+    </carrier_config>
+
+    <!-- MCC/MNC fallback for SIMs without a recognized carrier ID. -->
+    <!-- China Mobile -->
+    <carrier_config mcc="460" mnc="00" cid="-1">
+        <string name="gps.supl_host">supl.bd-caict.com</string>
+        <string name="gps.supl_port">7275</string>
+    </carrier_config>
+    <carrier_config mcc="460" mnc="02" cid="-1">
+        <string name="gps.supl_host">supl.bd-caict.com</string>
+        <string name="gps.supl_port">7275</string>
+    </carrier_config>
+    <carrier_config mcc="460" mnc="04" cid="-1">
+        <string name="gps.supl_host">supl.bd-caict.com</string>
+        <string name="gps.supl_port">7275</string>
+    </carrier_config>
+    <carrier_config mcc="460" mnc="07" cid="-1">
+        <string name="gps.supl_host">supl.bd-caict.com</string>
+        <string name="gps.supl_port">7275</string>
+    </carrier_config>
+    <carrier_config mcc="460" mnc="08" cid="-1">
+        <string name="gps.supl_host">supl.bd-caict.com</string>
+        <string name="gps.supl_port">7275</string>
+    </carrier_config>
+    <carrier_config mcc="460" mnc="13" cid="-1">
+        <string name="gps.supl_host">supl.bd-caict.com</string>
+        <string name="gps.supl_port">7275</string>
+    </carrier_config>
+
+    <!-- China Unicom -->
+    <carrier_config mcc="460" mnc="01" cid="-1">
+        <string name="gps.supl_host">supl.bd-caict.com</string>
+        <string name="gps.supl_port">7275</string>
+    </carrier_config>
+    <carrier_config mcc="460" mnc="06" cid="-1">
+        <string name="gps.supl_host">supl.bd-caict.com</string>
+        <string name="gps.supl_port">7275</string>
+    </carrier_config>
+    <carrier_config mcc="460" mnc="09" cid="-1">
+        <string name="gps.supl_host">supl.bd-caict.com</string>
+        <string name="gps.supl_port">7275</string>
+    </carrier_config>
+    <carrier_config mcc="460" mnc="10" cid="-1">
+        <string name="gps.supl_host">supl.bd-caict.com</string>
+        <string name="gps.supl_port">7275</string>
+    </carrier_config>
+
+    <!-- China Telecom -->
+    <carrier_config mcc="460" mnc="03" cid="-1">
+        <string name="gps.supl_host">supl.bd-caict.com</string>
+        <string name="gps.supl_port">7275</string>
+    </carrier_config>
+    <carrier_config mcc="460" mnc="05" cid="-1">
+        <string name="gps.supl_host">supl.bd-caict.com</string>
+        <string name="gps.supl_port">7275</string>
+    </carrier_config>
+    <carrier_config mcc="460" mnc="11" cid="-1">
+        <string name="gps.supl_host">supl.bd-caict.com</string>
+        <string name="gps.supl_port">7275</string>
+    </carrier_config>
+    <carrier_config mcc="460" mnc="12" cid="-1">
+        <string name="gps.supl_host">supl.bd-caict.com</string>
+        <string name="gps.supl_port">7275</string>
+    </carrier_config>
+    <carrier_config mcc="460" mnc="59" cid="-1">
+        <string name="gps.supl_host">supl.bd-caict.com</string>
+        <string name="gps.supl_port">7275</string>
+    </carrier_config>
+</carrier_config_list>
