@@ -1,5 +1,8 @@
 /vendor/bin/hw/android\.hardware\.bluetooth@1\.0-service\.huawei-compat    u:object_r:hal_bluetooth_default_exec:s0
 
+/vendor/bin/hw/android\.hardware\.drm@1\.1-service\.widevine               u:object_r:hal_drm_widevine_exec:s0
+/data/vendor/mediadrm(/.*)?                                                   u:object_r:mediadrm_vendor_data_file:s0
+
 /vendor/bin/hw/vendor\.huawei\.hardware\.hwdisplay\.displayengine@1\.2-service u:object_r:hal_display_hwdisplay_exec:s0
 
 # C00 EMUI 9.1 partition labels, matching aliases to physical nodes.
