@@ -8,6 +8,7 @@
 $(call inherit-product, device/huawei/hi3660/common.mk)
 
 PRODUCT_SYSTEM_PROPERTIES += \
+    ro.telephony.default_network=9 \
     telephony.lteOnCdmaDevice=1
 
 # Enable the 64-bit, known-blob audio stream ABI adapter for this product only.
