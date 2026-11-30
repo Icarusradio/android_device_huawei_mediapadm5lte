@@ -16,7 +16,6 @@ BOARD_SEPOLICY_M4DEFS += huawei_mediapadm5lte=true
 BOARD_VENDOR_SEPOLICY_DIRS += device/huawei/mediapadm5lte/sepolicy/vendor
 
 BOARD_WPA_SUPPLICANT_PRIVATE_LIB := //device/huawei/compat:lib_driver_cmd_hi1102
-WIFI_HIDL_UNIFIED_SUPPLICANT_SERVICE_RC_ENTRY := true
 
 # Dynamic partitions (China EMUI 9.1 layout)
 # Reuse preload as backing storage; leave prets and pretvs untouched.

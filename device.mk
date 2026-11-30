@@ -27,8 +27,8 @@ PRODUCT_PACKAGES += \
 # Graphics
 PRODUCT_PACKAGES += libGLES_huawei_compat
 
-# Use the AOSP AIDL supplicant on this product only.
-PRODUCT_PACKAGES += wpa_supplicant
+# Use the HI1102-adapted AOSP AIDL supplicant on this product only.
+PRODUCT_PACKAGES += wpa_supplicant_hi1102
 
 PRODUCT_COPY_FILES += \
     external/wpa_supplicant_8/wpa_supplicant/wpa_supplicant_template.conf:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/wpa_supplicant.conf \

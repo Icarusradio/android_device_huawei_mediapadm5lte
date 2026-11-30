@@ -1,0 +1,47 @@
+// SPDX-License-Identifier: Apache-2.0
+
+cc_defaults {
+    name: "hi1102_supplicant_defaults",
+    vendor: true,
+    defaults: ["wpa_supplicant_cflags_default"],
+    header_libs: ["wpa_supplicant_headers"],
+    static_libs: [
+        "libwpa_aidl",
+        "//device/huawei/compat:lib_driver_cmd_hi1102",
+    ],
+    shared_libs: [
+        "android.hardware.wifi.supplicant-V4-ndk",
+        "android.system.keystore2-V1-ndk",
+        "libbase",
+        "libbinder_ndk",
+        "libc",
+        "libcrypto",
+        "libcutils",
+        "libkeystore-engine-wifi-hidl",
+        "liblog",
+        "libnl",
+        "libssl",
+        "libutils",
+    ],
+    sanitize: {
+        cfi: true,
+    },
+}
+
+// Keep the upstream sources in an archive. The executable supplies the
+// nl80211 capability translation unit for HI1102; all others come from here.
+cc_library_static {
+    name: "libwpa_supplicant_hi1102_core",
+    defaults: ["hi1102_supplicant_defaults"],
+    srcs: [":wpa_supplicant_srcs"],
+}
+
+cc_binary {
+    name: "wpa_supplicant_hi1102",
+    defaults: ["hi1102_supplicant_defaults"],
+    relative_install_path: "hw",
+    srcs: ["wpa_supplicant_hi1102.c"],
+    static_libs: ["libwpa_supplicant_hi1102_core"],
+    init_rc: ["wpa_supplicant_hi1102.rc"],
+    required: ["android.hardware.wifi.supplicant.xml"],
+}
