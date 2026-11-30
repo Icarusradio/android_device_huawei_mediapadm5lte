@@ -15,6 +15,8 @@ BOARD_SEPOLICY_M4DEFS += huawei_mediapadm5lte=true
 
 BOARD_VENDOR_SEPOLICY_DIRS += device/huawei/mediapadm5lte/sepolicy/vendor
 
+TARGET_FS_CONFIG_GEN += device/huawei/mediapadm5lte/config.fs
+
 BOARD_WPA_SUPPLICANT_PRIVATE_LIB := //device/huawei/compat:lib_driver_cmd_hi1102
 
 # Dynamic partitions (China EMUI 9.1 layout)
