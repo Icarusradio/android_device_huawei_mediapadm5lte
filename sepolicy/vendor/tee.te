@@ -1,0 +1,10 @@
+# teecd verifies Widevine callers by reading the caller's /proc/<pid>/cmdline
+# (the first string must be the stock /vendor/preavs/bin/hw/... path) and the
+# caller process attributes; allow the tee domain to inspect the widevine HAL
+# process.
+allow tee hal_drm_widevine:dir search;
+allow tee hal_drm_widevine:file { open read getattr };
+allow tee hal_drm_widevine:process getattr;
+
+# Widevine L1 sessions issue additional teecd ioctls on top of the L3 set.
+allowxperm hal_drm_widevine teecd_device:chr_file ioctl { 0x7401 0x7402 0x7403 0x7405 0x7406 0x7409 0x740a 0x740c 0x740d 0x7412 0x7413 };
