@@ -24,6 +24,10 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     android.hardware.bluetooth@1.0-service.huawei-compat
 
+# Widevine HAL preavs-path symlink (teecd cmdline + vendor linker namespace)
+PRODUCT_PACKAGES += \
+    wv_hal_preavs_symlink
+
 # Graphics
 PRODUCT_PACKAGES += libGLES_huawei_compat
 

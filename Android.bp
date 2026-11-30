@@ -6,3 +6,13 @@
 
 soong_namespace {
 }
+
+// Widevine HAL: init must see the stock /vendor/preavs cmdline (teecd
+// whitelist) while bionic needs the realpath under /vendor/bin to select the
+// vendor linker namespace.
+install_symlink {
+    name: "wv_hal_preavs_symlink",
+    vendor: true,
+    installed_location: "preavs/bin/hw/android.hardware.drm@1.1-service.widevine",
+    symlink_target: "/vendor/bin/hw/android.hardware.drm@1.1-service.widevine",
+}
