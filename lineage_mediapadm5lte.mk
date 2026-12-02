@@ -21,6 +21,7 @@ PRODUCT_BRAND := HUAWEI
 PRODUCT_MODEL := MediaPad-M5
 PRODUCT_MANUFACTURER := HUAWEI
 
+# BuildDesc corresponds to the stock ro.huawei.build.fingerprint.
 PRODUCT_BUILD_PROP_OVERRIDES += \
-    BuildDesc="CMR-AL09-user 9.1.0 HUAWEICMR-AL09 333-OVS-LGRP2 release-keys" \
-    BuildFingerprint=HUAWEI/CMR-AL09/HWCMR:9/HUAWEICMR-AL09/9.1.0.333C432:user/release-keys
+    BuildDesc="CMR-AL09-user 102.0.0 HUAWEICMR-AL09 230-CHN-LGRP1 release-keys" \
+    BuildFingerprint=HUAWEI/CMR-AL09/HWCMR09:9/HUAWEICMR-AL09/102.0.0.230C00:user/release-keys

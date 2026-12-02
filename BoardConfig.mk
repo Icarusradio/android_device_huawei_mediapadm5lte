@@ -9,6 +9,9 @@ DEVICE_PATH := device/huawei/mediapadm5lte
 # Inherit from hi3660
 include device/huawei/hi3660/BoardConfigCommon.mk
 
+# Match the stock CMR-AL09 C00 ro.huawei.build.version.security_patch.
+VENDOR_SECURITY_PATCH := 2022-02-01
+
 BOARD_KERNEL_CMDLINE := $(filter-out androidboot.selinux=permissive,$(BOARD_KERNEL_CMDLINE))
 
 BOARD_SEPOLICY_M4DEFS += huawei_mediapadm5lte=true
