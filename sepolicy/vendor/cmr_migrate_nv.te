@@ -1,0 +1,16 @@
+type cmr_migrate_nv, domain;
+type cmr_migrate_nv_exec, exec_type, vendor_file_type, file_type;
+
+init_daemon_domain(cmr_migrate_nv)
+
+allow cmr_migrate_nv proc_cmdline:file r_file_perms;
+
+allow cmr_migrate_nv modem_file:filesystem getattr;
+allow cmr_migrate_nv modem_file:dir { getattr open read search write add_name remove_name };
+allow cmr_migrate_nv modem_file:file { create getattr open read write setattr rename unlink };
+allow cmr_migrate_nv block_device:dir search;
+allow cmr_migrate_nv { block_device modemnvm_block_device }:lnk_file read;
+allow cmr_migrate_nv modemnvm_block_device:blk_file getattr;
+
+allow cmr_migrate_nv modem_vendor_file:dir search;
+allow cmr_migrate_nv modem_vendor_file:file { getattr open read };

@@ -18,6 +18,7 @@ on zygote-start
     # so after the completion of the vold process started, mount_all modem partition and then boot modem.
     
     mount_all /vendor/etc/fstab.modem --early
+    exec_start cmr_migrate_nv
     wait /sys/devices/platform/his_modem/modem_sysboot_start
     write /sys/devices/platform/his_modem/modem_sysboot_start 1
     
@@ -75,6 +76,13 @@ service vendor.ril-daemon /vendor/bin/hw/rild
     group radio cache inet misc audio log readproc wakelock system
     capabilities BLOCK_SUSPEND NET_ADMIN NET_RAW
     disabled
+
+service cmr_migrate_nv /vendor/bin/cmr_migrate_nv
+    class core
+    user root
+    group root
+    disabled
+    oneshot
     
 on property:sys.rilprops_ready=1
     start vendor.ril-daemon
