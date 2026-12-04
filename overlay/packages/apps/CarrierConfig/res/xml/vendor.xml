@@ -9,6 +9,7 @@
     <carrier_config mcc="460" cid="1436">
         <string name="gps.supl_host">supl.bd-caict.com</string>
         <string name="gps.supl_port">7275</string>
+        <string name="wcdma_default_signal_strength_measurement_string">rscp</string>
     </carrier_config>
     <carrier_config mcc="460" cid="2237">
         <string name="gps.supl_host">supl.bd-caict.com</string>
@@ -46,18 +47,22 @@
     <carrier_config mcc="460" mnc="01" cid="-1">
         <string name="gps.supl_host">supl.bd-caict.com</string>
         <string name="gps.supl_port">7275</string>
+        <string name="wcdma_default_signal_strength_measurement_string">rscp</string>
     </carrier_config>
     <carrier_config mcc="460" mnc="06" cid="-1">
         <string name="gps.supl_host">supl.bd-caict.com</string>
         <string name="gps.supl_port">7275</string>
+        <string name="wcdma_default_signal_strength_measurement_string">rscp</string>
     </carrier_config>
     <carrier_config mcc="460" mnc="09" cid="-1">
         <string name="gps.supl_host">supl.bd-caict.com</string>
         <string name="gps.supl_port">7275</string>
+        <string name="wcdma_default_signal_strength_measurement_string">rscp</string>
     </carrier_config>
     <carrier_config mcc="460" mnc="10" cid="-1">
         <string name="gps.supl_host">supl.bd-caict.com</string>
         <string name="gps.supl_port">7275</string>
+        <string name="wcdma_default_signal_strength_measurement_string">rscp</string>
     </carrier_config>
 
     <!-- China Telecom -->
